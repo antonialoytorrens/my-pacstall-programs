@@ -5,7 +5,6 @@ gatus:gatus-pgsql
 gatus:gatus-sqlite
 glitchtip
 seafile-server-community
-weblate
 wger:pkgbase
 wger:wger
 wger:wger-pgsql

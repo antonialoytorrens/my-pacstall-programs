@@ -5,11 +5,6 @@ gatus:gatus-pgsql
 gatus:gatus-sqlite
 glitchtip
 seafile-server-community
-traccar:pkgbase
-traccar:traccar
-traccar:traccar-web
-traccar:traccar-pgsql
-traccar:traccar-mysql
 weblate
 wger:pkgbase
 wger:wger
